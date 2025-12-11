@@ -1,0 +1,12 @@
+<!-- product-badge.liquid -->
+{% comment %}
+  Shopify product badge snippet example.
+{% endcomment %}
+{% if product.compare_at_price > product.price %}
+  <span class="sc-badge">Sale</span>
+{% elsif product.tags contains 'bestseller' %}
+  <span class="sc-badge">Bestseller</span>
+{% endif %}
+<style>
+.sc-badge{background:#ff5a5f;color:#fff;padding:4px 8px;border-radius:12px;font-size:12px}
+</style>
